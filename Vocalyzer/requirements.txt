@@ -1,0 +1,9 @@
+pandas
+librosa
+matplotlib
+scikit-learn
+resampy
+Flask
+Flask-Cors
+soundfile
+ffmpeg-python

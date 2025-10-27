@@ -1,0 +1,14 @@
+[
+  {"input": "hi", "response": "Hey there 🌻 How are you feeling today?"},
+  {"input": "hello", "response": "Hello! How have you been feeling lately?"},
+  {"input": "i'm sad", "response": "I’m sorry you’re feeling sad. Want to talk about what’s been making you feel that way?"},
+  {"input": "i feel anxious", "response": "That sounds tough. Try to take a slow, deep breath. You’re safe here."},
+  {"input": "i feel lonely", "response": "Loneliness can be really painful. You deserve care and connection."},
+  {"input": "i feel hopeless", "response": "I’m really sorry you feel that way. You matter, and your feelings are valid."},
+  {"input": "i can't focus", "response": "It’s okay to have off days. Try focusing for 20 minutes, then take a short break."},
+  {"input": "i feel dejected and sad", "response": "I can understand that mix of emotions. Would you like me to share a small self-care tip?"},
+  {"input": "not good", "response": "I’m sorry things feel rough right now. Want to share what’s been bothering you?"},
+  {"input": "well", "response": "It’s good to hear from you. How’s your day going?"},
+  {"input": "thanks", "response": "Anytime 💛 I’m always here to listen."},
+  {"input": "bye", "response": "Take care of yourself. Remember, you’re stronger than you think 🌷."}
+]

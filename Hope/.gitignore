@@ -1,0 +1,40 @@
+# --- Python Virtual Environments & Cache ---
+# Ignores virtual environments, Python's cache, and environment files
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.env
+
+# --- Model & Training Outputs (The BIG Files) ---
+# This is the most important part.
+# We ignore the entire folders containing trained models,
+# results, and logs.
+chat_model/
+results/
+logs/
+
+# Also ignore common model and data file types
+*.pt
+*.bin
+*.h5
+*.safetensors
+*.ckpt
+*.sqlite3
+*.log
+
+# --- Node.js Dependencies ---
+# This is also a very large folder that should never be pushed
+node_modules/
+
+# --- IDE / OS Specific ---
+# Ignores files from VSCode and macOS
+.vscode/
+.DS_Store
+
+# --- Build Artifacts ---
+# Ignores common build output folders
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,373 @@
+/* Google font used via HTML link */
+:root{
+  --bg1: #f7f3ff;
+  --bg2: #e6f6ff;
+  --accent1: #8dcff0;
+  --accent2: #b8a1f7;
+  --card: rgba(255,255,255,0.95);
+  --muted: #6b7280;
+  --bot-bg: #f0ebff;
+  --user-bg: #a3d8f4;
+}
+
+* { box-sizing: border-box; }
+body {
+  font-family: "Poppins", "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, var(--bg1) 0%, var(--bg2) 100%);
+  color: #111827;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  -webkit-font-smoothing:antialiased;
+}
+
+.chat-container {
+  width: 94%;
+  max-width: 720px;
+  height: 88vh;
+  background: var(--card);
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(28,45,75,0.12);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(120,120,140,0.06);
+}
+
+.chat-header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding: 18px 22px;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: #fff;
+}
+
+.header-left h2 {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.35rem;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.header-left .subtitle {
+  margin: 4px 0 0;
+  font-size: 0.95rem;
+  opacity: 0.95;
+  color: rgba(255,255,255,0.95);
+}
+
+.header-right {
+  display:flex;
+  align-items:center;
+  gap: 10px;
+}
+
+
+.icon-btn {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.icon-btn:hover { transform: translateY(-1px); }
+
+.chat-box {
+  flex-grow: 1;
+  padding: 22px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0));
+}
+
+.message {
+  display:flex;
+  max-width: 85%;
+}
+
+.bubble {
+  padding: 12px 16px;
+  border-radius: 16px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  box-shadow: 0 6px 18px rgba(31,41,55,0.04);
+}
+
+.bot-message {
+  align-self: flex-start;
+  background: var(--bot-bg);
+  color: #111827;
+  border-bottom-left-radius: 6px;
+}
+
+.user-message {
+  align-self: flex-end;
+  background: var(--user-bg);
+  color: #000;
+  border-bottom-right-radius: 6px;
+}
+
+.bubble p { margin: 0; white-space: pre-wrap; }
+
+.chat-input-form {
+  display: flex;
+  gap: 12px;
+  padding: 14px 18px;
+  border-top: 1px solid rgba(15,23,42,0.04);
+  background: #fff;
+  align-items:center;
+}
+
+#user-input {
+  flex-grow: 1;
+  padding: 12px 14px;
+  border: 1px solid rgba(15,23,42,0.06);
+  border-radius: 14px;
+  font-size: 1rem;
+}
+
+#user-input:focus {
+  outline: none;
+  border-color: rgba(139,92,246,0.35);
+  box-shadow: 0 0 8px rgba(139,92,246,0.08);
+}
+
+.chat-input-form button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.chat-input-form button:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(139,92,246,0.08); }
+
+/* typing dots */
+.typing-dots { display:flex; align-items:center; gap:6px; margin:0; }
+.dot {
+  height: 8px;
+  width: 8px;
+  background-color: #8b8b8b;
+  border-radius: 50%;
+  display: inline-block;
+  animation: typing 1.2s infinite ease-in-out;
+}
+
+
+/* Remove default margin from h2 and p inside the text block for better alignment */
+.header-left div h2, 
+.header-left div p {
+  margin: 0; 
+}
+
+/* --- CORRECTED Styles for Hope Header --- */
+
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Vertically center items in the header */
+    padding: 15px 20px; /* Adjust padding as needed */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative; /* Needed for absolute positioning of elements if any */
+    z-index: 10;
+    background: linear-gradient(135deg, #a7d9ff, #c3a7ff); /* Adjust to match your header background */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-left {
+    display: flex; /* Makes logo and text content align in a row */
+    align-items: center; /* Vertically centers the logo with the text block */
+    gap: 15px; /* Space between the logo and the text */
+
+    /* Ensure text doesn't wrap awkwardly */
+    white-space: nowrap; 
+}
+
+.header-logo {
+    width: 50px; /* Larger, more prominent logo */
+    height: 50px;
+    border-radius: 10px; /* Optional: slight rounded corners for the logo */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+    object-fit: contain; /* Ensures logo scales without distortion */
+    background-color: #ffffff; /* Background for logo if it has transparency */
+    padding: 5px; /* Space inside logo border */
+}
+
+.header-left div {
+    display: flex;
+    flex-direction: column; /* Stacks H2 and P vertically */
+    justify-content: center; /* Vertically centers H2 and P within their container */
+    height: 100%; /* Ensure it takes full height to align with logo */
+}
+
+.header-left h2 {
+    font-size: 1.6rem; /* Make Hope title more prominent */
+    font-weight: 700;
+    color: #0d2e4a; /* Darker color for contrast */
+    margin: 0; /* Remove default margins */
+    line-height: 1.2; /* Adjust line height for better spacing */
+    display: flex;
+    align-items: center;
+}
+
+.header-left .subtitle {
+    font-size: 0.85rem; /* Subtitle slightly smaller */
+    color: #3b5a77; /* Slightly lighter color than main title */
+    margin: 0; /* Remove default margins */
+    line-height: 1.2;
+}
+
+.header-left h2 .leaf {
+    font-size: 1.3rem; /* Adjust leaf size to match new h2 size */
+    margin-left: 8px; /* Space between "Hope" and the leaf */
+    vertical-align: middle; /* Ensures it sits well on the line */
+    line-height: 1; /* Helps with precise vertical alignment */
+}
+
+.header-right {
+    display: flex;
+    align-items: center; /* Vertically center the clear button */
+}
+
+/* Adjust the "Clear" button for better visibility if needed */
+.icon-btn {
+    background-color: #5a75a7; /* A more prominent button color */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+}
+
+.icon-btn:hover {
+    background-color: #4a6597;
+}
+
+/* --- Footer Note Adjustments --- */
+.footer-note {
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 0.75rem;
+    color: #444; /* Darker color for readability */
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    box-sizing: border-box;
+    background: #f0f0f0; /* Light background for contrast */
+    border-top: 1px solid #e0e0e0;
+}
+
+/* Ensure the chat-box takes up remaining space and looks clean */
+.chat-box {
+    flex-grow: 1; /* Allow chat box to expand */
+    overflow-y: auto; /* Enable scrolling */
+    padding: 20px;
+    background-color: #ffffff; /* White background for chat bubbles */
+    border-radius: 0 0 15px 15px; /* Rounded corners only at bottom */
+}
+
+/* --- Input Form Adjustments --- */
+.chat-input-form {
+    display: flex;
+    padding: 15px 20px;
+    background-color: #f7f7f7; /* Slightly lighter background for the input area */
+    border-top: 1px solid #e0e0e0;
+    border-radius: 0 0 15px 15px; /* Rounded corners for the input area */
+}
+
+.chat-input-form input[type="text"] {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 25px; /* More rounded input field */
+    font-size: 1rem;
+    outline: none;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.chat-input-form button {
+    background-color: #6a95e0; /* A pleasant blue for the send button */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    margin-left: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.chat-input-form button:hover {
+    background-color: #5a80d0;
+    transform: translateY(-1px);
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 600px) {
+    .chat-container {
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        max-height: none;
+        border-radius: 0;
+    }
+
+    .chat-header, .chat-input-form, .footer-note {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .header-left h2 {
+        font-size: 1.4rem;
+    }
+
+    .header-left .subtitle {
+        font-size: 0.75rem;
+    }
+
+    .header-logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .chat-input-form input[type="text"],
+    .chat-input-form button {
+        padding: 10px 15px;
+    }
+}
+
+@keyframes typing {
+  0%, 80%, 100% { opacity: 0; transform: translateY(0); }
+  40% { opacity: 1; transform: translateY(-4px); }
+}
+
+/* footer note */
+.footer-note {
+  padding: 8px 18px;
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--muted);
+  background: transparent;
+}
+
+/* responsive */
+@media (max-width: 520px) {
+  .chat-container { height: 96vh; border-radius: 14px; }
+  .header-left h2 { font-size: 1.1rem; }
+  .chat-box { padding: 14px; }
+  .bubble { padding: 10px 12px; }
+}

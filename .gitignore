@@ -1,0 +1,25 @@
+# --- Python Virtual Environments & Cache ---
+# Ignores all common virtual env and cache folders
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.env
+
+# --- IDE / OS Specific ---
+# Ignores files from VSCode, macOS, and Windows
+.vscode/
+.DS_Store
+Thumbs.db
+.idea/
+
+# --- Build Artifacts ---
+# Ignores common build/distribution folders
+dist/
+build/
+*.egg-info/
+
+# --- Node.js Dependencies ---
+# This is a very large folder and common to many projects
+node_modules/

@@ -1,0 +1,48 @@
+# --- Python Virtual Environments ---
+# Ignores common virtual environment folders
+venv/
+env/
+.venv/
+.env
+
+# --- Python Cache & Compiled Files ---
+# Ignores Python bytecode and cache folders
+__pycache__/
+*.pyc
+
+# --- Distribution / Build Artifacts ---
+build/
+dist/
+*.egg-info/
+
+# --- Flask Specific ---
+# Ignores the Flask instance folder (often contains configs/db)
+instance/
+
+# --- Project-Specific: Data & Models ---
+# Ignores the raw data directory (based on your notebook)
+data/
+
+# Ignores the trained models, scaler, and encoder
+# These are large binary files and should not be tracked in Git.
+# Your `app.py` loads from `../models/`, so this folder is likely at the root.
+models/
+
+# --- Temporary Files ---
+# Ignores the temporary audio files your app.py creates
+temp_input_audio.wav
+temp_output_audio.wav
+
+# --- Jupyter Notebook ---
+# Ignores the checkpoint files Jupyter creates
+.ipynb_checkpoints/
+
+# --- OS / IDE Specific ---
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VSCode
+.vscode/
